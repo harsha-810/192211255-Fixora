@@ -1,0 +1,88 @@
+.card {
+  width: 260px;
+  border-radius: 14px;
+  padding: 18px;
+  margin: 12px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Title */
+.title {
+  font-size: 19px;
+  font-weight: 600;
+  margin-bottom: 4px;
+  color: #222;
+}
+
+/* Category */
+.category {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 12px;
+}
+
+/* Details section */
+.details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+/* Price */
+.price {
+  font-size: 17px;
+  font-weight: 700;
+  color: #2e7d32;
+}
+
+/* Stock */
+.stock {
+  font-size: 13px;
+  color: #555;
+}
+
+/* Warning */
+.warning {
+  color: #d32f2f;
+  background: #fdecea;
+  padding: 6px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1976d2, #1565c0);
+  color: #ec7b0a;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn:hover {
+  background: linear-gradient(135deg, #1565c0, #0d47a1);
+  transform: scale(1.02);
+}
+
+/* Disabled button (important for >1000 price) */
+.btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}

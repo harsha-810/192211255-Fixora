@@ -1,0 +1,23 @@
+<div class="card">
+
+  <h3 class="title">{{ medicine.name }}</h3>
+
+  <p class="category">{{ medicine.categoryName }}</p>
+
+  <div class="details">
+    <span class="price">₹{{ medicine.price }}</span>
+
+    <span class="stock">Stock: {{ medicine.stock }}</span>
+  </div>
+
+  <!-- Prescription warning -->
+  <p *ngIf="medicine.price > 1000" class="warning">Prescription Required
+  </p>
+
+  <button class="btn" (click)="addToCart()"
+    [disabled]="medicine.stock === 0"
+  >
+    Add to Cart
+  </button>
+
+</div>

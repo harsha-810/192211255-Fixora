@@ -1,0 +1,5 @@
+<app-category-filter (categoryChanged)="onCategoryChange($event)"></app-category-filter>
+
+<div *ngFor="let med of medicines">
+  <app-medicine-card [medicine]="med"></app-medicine-card>
+</div>

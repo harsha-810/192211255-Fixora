@@ -1,0 +1,16 @@
+<h2>Add Medicine</h2>
+
+<input [(ngModel)]="medicine.name" placeholder="Name"><br><br>
+
+<input [(ngModel)]="medicine.price" type="number" placeholder="Price"><br><br>
+
+<input [(ngModel)]="medicine.stock" type="number" placeholder="Stock"><br><br>
+
+<select [(ngModel)]="medicine.categoryId">
+  <option value="0">Select Category</option>
+  <option *ngFor="let c of categories" [value]="c.id">
+    {{ c.name }}
+  </option>
+</select><br><br>
+
+<button (click)="submit()">Add Medicine</button>
