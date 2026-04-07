@@ -1,0 +1,275 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Migrations\\20260406071932_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Pharmacy\\Migrations\\20260406071932_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\controllers\\medicinecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\services\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\services\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\services\\medicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\models\\medicine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\dtos\\createmedicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\dtos\\createmedicinedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\dtos\\createcategorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\dtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\dtos\\categoryresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|c:\\users\\chevu\\androidstudioprojects\\pharmacy\\pharmacy\\services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5F75BD6-EB4F-416E-8B58-6D1B239262AE}|Pharmacy\\Pharmacy.csproj|solutionrelative:pharmacy\\services\\imedicineservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20260406071932_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Migrations\\20260406071932_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Migrations\\20260406071932_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Migrations\\20260406071932_InitialCreate.cs",
+              "RelativeToolTip": "Pharmacy\\Migrations\\20260406071932_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T07:19:33.254Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Program.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Program.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Program.cs",
+              "RelativeToolTip": "Pharmacy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:38:26.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\CategoryService.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Services\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\CategoryService.cs",
+              "RelativeToolTip": "Pharmacy\\Services\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:24:08.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Services\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\ICategoryService.cs",
+              "RelativeToolTip": "Pharmacy\\Services\\ICategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:43:14.61Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\appsettings.json",
+              "RelativeDocumentMoniker": "Pharmacy\\appsettings.json",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\appsettings.json",
+              "RelativeToolTip": "Pharmacy\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-06T06:50:44.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MedicineController.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Controllers\\MedicineController.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Controllers\\MedicineController.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Controllers\\MedicineController.cs",
+              "RelativeToolTip": "Pharmacy\\Controllers\\MedicineController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:21:29.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Pharmacy\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAgwAwAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:21:42.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Pharmacy\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:21:00.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MedicineService.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\MedicineService.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Services\\MedicineService.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\MedicineService.cs",
+              "RelativeToolTip": "Pharmacy\\Services\\MedicineService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:24:30.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Medicine.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Models\\Medicine.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Models\\Medicine.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Models\\Medicine.cs",
+              "RelativeToolTip": "Pharmacy\\Models\\Medicine.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:22:19.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Models\\Category.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Models\\Category.cs",
+              "RelativeToolTip": "Pharmacy\\Models\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:22:07.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CreateMedicineDto.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CreateMedicineDto.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\DTOs\\CreateMedicineDto.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CreateMedicineDto.cs",
+              "RelativeToolTip": "Pharmacy\\DTOs\\CreateMedicineDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:30:28.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CreateCategoryDto.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CreateCategoryDto.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\DTOs\\CreateCategoryDto.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CreateCategoryDto.cs",
+              "RelativeToolTip": "Pharmacy\\DTOs\\CreateCategoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:28:47.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CategoryResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CategoryResponseDto.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\DTOs\\CategoryResponseDto.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\DTOs\\CategoryResponseDto.cs",
+              "RelativeToolTip": "Pharmacy\\DTOs\\CategoryResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:29:30.168Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IMedicineService.cs",
+              "DocumentMoniker": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\IMedicineService.cs",
+              "RelativeDocumentMoniker": "Pharmacy\\Services\\IMedicineService.cs",
+              "ToolTip": "C:\\Users\\CHEVU\\AndroidStudioProjects\\Pharmacy\\Pharmacy\\Services\\IMedicineService.cs",
+              "RelativeToolTip": "Pharmacy\\Services\\IMedicineService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T06:43:42.468Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
